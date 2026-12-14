@@ -1,9 +1,10 @@
 {
-  "ver": "13.12",
-  "zip": "https://USERNAME.github.io/hisaab-auto-updates/Hisaab-Auto.zip",
+  "ver": "13.13",
+  "zip": "https://sjhubli-glitch.github.io/hisaab-auto-updates/Hisaab-Auto.zip",
   "notes": [
     "Copy to another company: masters first (Step 1), then vouchers",
     "Each company's vouchers in their own Manual voucher type - bill numbers stay the same",
-    "GST rate, HSN, UQC, GSTIN, State/Country copied with masters - GSTR-1 shows the bills correctly"
+    "GST rate, HSN, UQC, GSTIN, State/Country copied with masters - GSTR-1 shows the bills correctly",
+    "Update check: the app now tells you when a new version is available"
   ]
 }
