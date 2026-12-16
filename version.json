@@ -1,11 +1,10 @@
 {
-  "ver": "13.17",
+  "ver": "13.18",
   "zip": "https://sjhubli-glitch.github.io/hisaab-auto-updates/Hisaab-Auto.zip",
   "notes": [
-    "GSTR-2B: moving / bringing back voucher dates now really changes them in Tally (was \"altered 0\")",
-    "Undo of a date move works; same fix for date changes in Edit entries, Bank statement and bulk changes",
-    "Settings: default ledger boxes now suggest your Tally ledgers and warn if a name is not in Tally",
-    "Changing the Default Purchase ledger updates all GSTR-2B goods bills still on the old default",
-    "Reverse charge bills shown separately, not ticked by default, with their own reco button and difference line"
+    "Debit / Credit Note: supplier's note no. and date now go into 'Provide GST details' (Supplier's Debit/Credit Note No.)",
+    "GSTR-2B: warning when Debit Note numbering in Tally is not Manual (supplier's note no. would not be the voucher no.)",
+    "Narration from GSTR-2B no longer shows a strange 'Â·' sign in Tally",
+    "Includes 13.17: GSTR-2B date move fix, ledger suggestions in Settings, reverse charge bills kept separate"
   ]
 }
