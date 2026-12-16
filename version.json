@@ -1,9 +1,9 @@
 {
-  "ver": "13.21",
+  "ver": "13.22",
   "zip": "https://sjhubli-glitch.github.io/hisaab-auto-updates/Hisaab-Auto.zip",
   "notes": [
-    "User guide inside the app - English and Hindi (Help & setup, and a 'Full guide' link in every Help panel). Print or save as PDF",
-    "Make ledgers bill-wise: one click 'Use the first day of books' - every old bill its own number",
+    "Rate categories: 'Rate per' Main unit or Alternate unit - give the rate per Sqft / Kg / Box and each item's MRP is worked out with its own conversion (1 Pcs = 32 Sqft)",
+    "User guide in English and Hindi inside the app (Help & setup)",
     "One-click update: 'Update now' button (needs Tally Bridge v7 - came with 13.19)"
   ]
 }
