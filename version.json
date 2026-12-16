@@ -1,10 +1,9 @@
 {
-  "ver": "13.18",
+  "ver": "13.19",
   "zip": "https://sjhubli-glitch.github.io/hisaab-auto-updates/Hisaab-Auto.zip",
   "notes": [
-    "Debit / Credit Note: supplier's note no. and date now go into 'Provide GST details' (Supplier's Debit/Credit Note No.)",
-    "GSTR-2B: warning when Debit Note numbering in Tally is not Manual (supplier's note no. would not be the voucher no.)",
-    "Narration from GSTR-2B no longer shows a strange 'Â·' sign in Tally",
-    "Includes 13.17: GSTR-2B date move fix, ledger suggestions in Settings, reverse charge bills kept separate"
+    "One-click update: 'Update now' button - the Tally Bridge downloads the new version and puts the files in your folder (old files kept in _old_versions)",
+    "This one time, update by hand (download, unzip, copy over the folder) - after that, updates are one click",
+    "Includes 13.18: supplier's note no. in GST details, Debit Note numbering warning, narration fix"
   ]
 }
