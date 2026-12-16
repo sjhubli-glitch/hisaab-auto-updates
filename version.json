@@ -1,9 +1,9 @@
 {
-  "ver": "13.20",
+  "ver": "13.21",
   "zip": "https://sjhubli-glitch.github.io/hisaab-auto-updates/Hisaab-Auto.zip",
   "notes": [
-    "Make ledgers bill-wise: one click 'Use the first day of books' - every old bill gets its own number, no Opening Balance",
-    "One-click update: 'Update now' button (needs Tally Bridge v7 - came with 13.19)",
-    "Includes 13.19: one-click update; 13.18: supplier's note no. in GST details, Debit Note numbering warning"
+    "User guide inside the app - English and Hindi (Help & setup, and a 'Full guide' link in every Help panel). Print or save as PDF",
+    "Make ledgers bill-wise: one click 'Use the first day of books' - every old bill its own number",
+    "One-click update: 'Update now' button (needs Tally Bridge v7 - came with 13.19)"
   ]
 }
