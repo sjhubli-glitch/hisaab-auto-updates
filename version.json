@@ -1,10 +1,11 @@
 {
-  "ver": "13.13",
+  "ver": "13.17",
   "zip": "https://sjhubli-glitch.github.io/hisaab-auto-updates/Hisaab-Auto.zip",
   "notes": [
-    "Copy to another company: masters first (Step 1), then vouchers",
-    "Each company's vouchers in their own Manual voucher type - bill numbers stay the same",
-    "GST rate, HSN, UQC, GSTIN, State/Country copied with masters - GSTR-1 shows the bills correctly",
-    "Update check: the app now tells you when a new version is available"
+    "GSTR-2B: moving / bringing back voucher dates now really changes them in Tally (was \"altered 0\")",
+    "Undo of a date move works; same fix for date changes in Edit entries, Bank statement and bulk changes",
+    "Settings: default ledger boxes now suggest your Tally ledgers and warn if a name is not in Tally",
+    "Changing the Default Purchase ledger updates all GSTR-2B goods bills still on the old default",
+    "Reverse charge bills shown separately, not ticked by default, with their own reco button and difference line"
   ]
 }
