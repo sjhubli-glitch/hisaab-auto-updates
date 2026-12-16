@@ -1,9 +1,9 @@
 {
-  "ver": "13.19",
+  "ver": "13.20",
   "zip": "https://sjhubli-glitch.github.io/hisaab-auto-updates/Hisaab-Auto.zip",
   "notes": [
-    "One-click update: 'Update now' button - the Tally Bridge downloads the new version and puts the files in your folder (old files kept in _old_versions)",
-    "This one time, update by hand (download, unzip, copy over the folder) - after that, updates are one click",
-    "Includes 13.18: supplier's note no. in GST details, Debit Note numbering warning, narration fix"
+    "Make ledgers bill-wise: one click 'Use the first day of books' - every old bill gets its own number, no Opening Balance",
+    "One-click update: 'Update now' button (needs Tally Bridge v7 - came with 13.19)",
+    "Includes 13.19: one-click update; 13.18: supplier's note no. in GST details, Debit Note numbering warning"
   ]
 }
