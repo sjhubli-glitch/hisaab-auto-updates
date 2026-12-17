@@ -1,10 +1,10 @@
 {
-  "ver": "13.23",
+  "ver": "13.26",
   "zip": "https://sjhubli-glitch.github.io/hisaab-auto-updates/Hisaab-Auto.zip",
   "notes": [
-    "New page More -> TDL add-ons: download every TDL from one place - Triple Discount, Discount Ledger report, Hisaab Auto add-on, Salesman and Pay-now reports",
-    "Pay-now Discount TDL v2: set the discount slabs and GST % inside Tally (Gateway -> Pay-now Discount -> Set discount slabs)",
-    "Discount Ledger report v5: Opening Balance on the From date (was the books' opening), faster",
-    "Includes 13.22: rate categories with rate per alternate unit (Sqft, Kg, Box)"
+    "Test licence switched off: a licence key is now needed on every computer",
+    "GSTR-2B: bills deleted in Tally are ticked again after Check again (was 'Make 0 voucher')",
+    "Debit notes: 'bill no. differs' can be fixed from the reco (supplier's note no. saved in Provide GST details)",
+    "Includes 13.24-13.25 fixes"
   ]
 }
