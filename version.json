@@ -1,12 +1,12 @@
 {
-  "ver": "13.33",
+  "ver": "13.34",
   "zip": "https://sjhubli-glitch.github.io/hisaab-auto-updates/Hisaab-Auto.zip",
   "notes": [
+    "GSTR-2B: tabs All bills / Goods / Service - Make makes only the bills of the open tab",
+    "GSTR-2B list: goods first, then service, each sorted by date",
     "GSTR-2B: new GST % column (5%, 18%, 5% + 18%) from the portal file or worked out from GST and taxable",
     "GSTR-2B: suggests the Tally ledger with that rate in its name (e.g. 'Purchase 18%') - one click to use it",
     "GSTR-2B: 'For all ticked' can be limited to one GST % (set the ledger for all 18% bills at once)",
-    "GSTR-2B list fits the screen - no more scrolling left and right",
-    "Bank statement reads more bank formats: Op. Bal, B/F, Brought forward, Balance as on (top), opening given as a dated line - never taken as a transaction; dated Total / Closing lines skipped",
-    "Party ledger reco reads more ledger formats: Previous / Old balance, Balance as on (top = opening, bottom = closing), B/d, C/d; Total lines of the print are skipped"
+    "GSTR-2B list fits the screen - no more scrolling left and right"
   ]
 }
