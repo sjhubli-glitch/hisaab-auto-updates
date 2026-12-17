@@ -1,10 +1,10 @@
 {
-  "ver": "13.29",
+  "ver": "13.30",
   "zip": "https://sjhubli-glitch.github.io/hisaab-auto-updates/Hisaab-Auto.zip",
   "notes": [
+    "Party ledger reco: our entries booked after the To date (within 'Dates may differ by' days) are matched with the party's bills - no false difference when the party's ledger ends earlier",
     "Party ledger reco: 'Open. bal', 'Opn bal', 'O/B' lines in the party's file are read as their opening balance (bill-wise opening lines added up)",
     "Party ledger reco: the party's opening balance is found even when their file shows it as an ordinary entry ('Opening', 'Op. Bal' or an entry equal to our opening in the first days) - it is no longer counted twice",
-    "GSTR-2B list now shows only on the GSTR-2B page (was showing under Salesman report and other pages)",
-    "Test licence switched off: a licence key is now needed on every computer"
+    "GSTR-2B list now shows only on the GSTR-2B page (was showing under Salesman report and other pages)"
   ]
 }
