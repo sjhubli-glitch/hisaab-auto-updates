@@ -1,9 +1,10 @@
 {
-  "ver": "13.22",
+  "ver": "13.23",
   "zip": "https://sjhubli-glitch.github.io/hisaab-auto-updates/Hisaab-Auto.zip",
   "notes": [
-    "Rate categories: 'Rate per' Main unit or Alternate unit - give the rate per Sqft / Kg / Box and each item's MRP is worked out with its own conversion (1 Pcs = 32 Sqft)",
-    "User guide in English and Hindi inside the app (Help & setup)",
-    "One-click update: 'Update now' button (needs Tally Bridge v7 - came with 13.19)"
+    "New page More -> TDL add-ons: download every TDL from one place - Triple Discount, Discount Ledger report, Hisaab Auto add-on, Salesman and Pay-now reports",
+    "Pay-now Discount TDL v2: set the discount slabs and GST % inside Tally (Gateway -> Pay-now Discount -> Set discount slabs)",
+    "Discount Ledger report v5: Opening Balance on the From date (was the books' opening), faster",
+    "Includes 13.22: rate categories with rate per alternate unit (Sqft, Kg, Box)"
   ]
 }
