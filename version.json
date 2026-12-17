@@ -1,10 +1,10 @@
 {
-  "ver": "13.28",
+  "ver": "13.29",
   "zip": "https://sjhubli-glitch.github.io/hisaab-auto-updates/Hisaab-Auto.zip",
   "notes": [
+    "Party ledger reco: 'Open. bal', 'Opn bal', 'O/B' lines in the party's file are read as their opening balance (bill-wise opening lines added up)",
     "Party ledger reco: the party's opening balance is found even when their file shows it as an ordinary entry ('Opening', 'Op. Bal' or an entry equal to our opening in the first days) - it is no longer counted twice",
     "GSTR-2B list now shows only on the GSTR-2B page (was showing under Salesman report and other pages)",
-    "Test licence switched off: a licence key is now needed on every computer",
-    "GSTR-2B: bills deleted in Tally are ticked again after Check again (was 'Make 0 voucher')"
+    "Test licence switched off: a licence key is now needed on every computer"
   ]
 }
