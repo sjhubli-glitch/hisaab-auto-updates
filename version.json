@@ -1,12 +1,12 @@
 {
-  "ver": "13.37",
+  "ver": "13.38",
   "zip": "https://sjhubli-glitch.github.io/hisaab-auto-updates/Hisaab-Auto.zip",
   "notes": [
+    "GSTR-2B reco: Journals without GST lines (payment, TDS, discount journals) are no longer shown as 'Only in Tally'",
     "Bank statement: bill references only for parties Tally reports as bill-wise; all others go as plain receipts / payments",
     "Bank statement / receipts / payments: parties that are NOT bill-wise in Tally get no bill references - vouchers go into Tally (were refused)",
     "Pending bills are read only for bill-wise parties",
     "Bank statement: when pending bills cannot be read, Tally's own reason is shown with what to check",
-    "GSTR-2B: tabs All bills / Goods / Service - Make makes only the bills of the open tab",
-    "GSTR-2B list: goods first, then service, each sorted by date"
+    "GSTR-2B: tabs All bills / Goods / Service - Make makes only the bills of the open tab"
   ]
 }
