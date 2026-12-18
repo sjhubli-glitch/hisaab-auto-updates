@@ -1,12 +1,12 @@
 {
-  "ver": "13.40",
+  "ver": "13.41",
   "zip": "https://sjhubli-glitch.github.io/hisaab-auto-updates/Hisaab-Auto.zip",
   "notes": [
+    "Item vouchers use the company's own main godown (works when 'Main Location' was renamed)",
     "Safety rule on every page: ledgers that are not bill-wise in Tally never get bill references, so Tally does not refuse the voucher (bill-wise companies keep their references)",
     "FIX: 'Check and send' box was empty on Bank statement, Bulk receipts / payments and other pages (since 13.27) - vouchers can be sent again",
     "GSTR-2B reco: Journals without GST lines (payment, TDS, discount journals) are no longer shown as 'Only in Tally'",
     "Bank statement: bill references only for parties Tally reports as bill-wise; all others go as plain receipts / payments",
-    "Bank statement / receipts / payments: parties that are NOT bill-wise in Tally get no bill references - vouchers go into Tally (were refused)",
-    "Pending bills are read only for bill-wise parties"
+    "Bank statement / receipts / payments: parties that are NOT bill-wise in Tally get no bill references - vouchers go into Tally (were refused)"
   ]
 }
