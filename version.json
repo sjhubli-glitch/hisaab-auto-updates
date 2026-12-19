@@ -1,12 +1,12 @@
 {
-  "ver": "13.44",
+  "ver": "13.45",
   "zip": "https://sjhubli-glitch.github.io/hisaab-auto-updates/Hisaab-Auto.zip",
   "notes": [
+    "TripleDiscount.tdl v8: D1 / D2 / D3 % and Net Rate before Quantity - Tally's own columns and 'Rate (Incl. of Tax)' title stay in place",
     "TripleDiscount.tdl v7: titles on the 2nd heading line (e.g. 'Rate (Incl. of Tax)') stay over their own column",
     "TripleDiscount.tdl v6: narrow D1 % / D2 % / D3 % and Net Rate columns, so Rate, Rate (Incl. of Tax), per, Disc % and Amount have room on screen",
     "Bank statement: under each party the bill(s) it settles, what is still due and what is extra (On Account)",
     "Bank statement: 'take as discount' for the amount still due - the discount line goes inside the same Receipt / Payment (Discount Allowed / Discount Received)",
-    "Bank statement: 'Tick all suggested' for amounts up to a limit you set",
-    "Item vouchers use the company's own main godown (works when 'Main Location' was renamed)"
+    "Bank statement: 'Tick all suggested' for amounts up to a limit you set"
   ]
 }
