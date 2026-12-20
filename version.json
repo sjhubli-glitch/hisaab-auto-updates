@@ -1,15 +1,15 @@
 {
-  "ver": "13.53",
+  "ver": "13.56",
   "zip": "https://sjhubli-glitch.github.io/hisaab-auto-updates/Hisaab-Auto.zip",
   "notes": [
+    "Bank statement: discount can be recorded inside the receipt / payment, or as a separate Journal against the same bill (choose in 'Bills & discount')",
+    "Bank statement: ✎ Choose bills on every bill-wise line — untick a disputed bill and the next bill is taken in its place (that bill is left out for the whole statement for this party); take a credit note / advance off; change amounts; ↺ automatic goes back to oldest-first",
     "Bank statement: a bill-wise party typed by hand now shows its pending bills and discount too (like a party the app found); the list keeps its scroll place",
     "Bank statement: the party ledger is looked for in every column (narration, ref, remarks…), any bank",
     "Bank statement: after 'Check with Tally' the lines still missing are ticked and shown first; already-in-Tally lines sit in their own group (hidden, click to show)",
     "Bank statement: Filter box (e.g. 'charges') — only those lines shown; Apply sets one ledger for all shown lines; Tick only these",
     "Bulk payments / receipts: 'Same ledger for all rows' — type only date, amount, ref, narration",
     "Bank statement: a 'Carried Forward' / 'Closing Balance' line is never taken as a transaction (IndusInd prints a ref on it)",
-    "Bank statement: the party ledger is found even when the Tally name has M/s, a city or branch after '-', ',' or '(' , or Enterprise vs Enterprises — only when exactly one ledger fits",
-    "GSTR-2B: stock item is optional — a goods bill with a stock item becomes an Item Invoice, without one an Accounting Invoice (decided bill by bill)",
-    "New start page: tiles in the middle, no side menu. A page opens full screen; ✕ Close (or Esc) goes back to the tiles; ☰ switches to another page"
+    "Bank statement: the party ledger is found even when the Tally name has M/s, a city or branch after '-', ',' or '(' , or Enterprise vs Enterprises — only when exactly one ledger fits"
   ]
 }
