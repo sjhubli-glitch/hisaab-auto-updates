@@ -1,15 +1,18 @@
 {
-  "ver": "13.58",
+  "ver": "13.62",
   "zip": "https://sjhubli-glitch.github.io/hisaab-auto-updates/Hisaab-Auto.zip",
   "notes": [
+    "Bank statement: new flow with tabs — ✔ Matched in Tally (set bank date) · ? To confirm · ➕ Only in bank (post) · ↩ Cheque returns · ⚠ Only in Tally · 📅 Day by day",
+    "Bank statement: cheque returns are found as soon as the statement is read (same amount in and out, return word or cheque-clearing lines within 2 days) and are not posted unless ticked",
+    "Bank statement: at the top of 'Only in bank' — party lines adjusted against bills or posted On Account; discount in the same voucher or as a separate Journal",
+    "Bank statement: better bill suggestion — bills that add up exactly to the amount, then bills a little more than the amount (short part offered as discount / credit note / still due), then oldest first",
+    "Bank statement: a short payment asks why — still due (party pays later) · discount · a credit note (picked from the party's pending notes); an excess payment goes On Account as advance",
+    "Every ledger / item / party box on every screen grows with the name, so the full ledger name can be read (and shows on mouse-over)",
+    "Bank reconciliation: only same date + same amount is matched by itself; a cheque cleared days later, a small amount difference or a returned cheque is only suggested, with the reason (confirm one by one or all)",
+    "Bank reconciliation: Tally is read from 60 days before the statement, so an older cheque cleared now is found and not posted again",
+    "Bank reconciliation: new 'Day by day' table — bank and Tally in / out / balance / difference for every date, the first day with a difference marked; click a day to see both sides line by line",
     "Bank statement: the Bank reconciliation box is always on view again (it had folded into the notes); '✔ Save bank date in Tally' also sits on the 'Already in Tally' group; after the new vouchers are made the statement is checked with Tally again, so they get their bank date with the same button",
     "Bank statement: after ✎ Choose bills, money still due on a chosen bill can be taken as discount (inside the receipt or as a separate Journal), like in automatic",
-    "Bank statement: discount can be recorded inside the receipt / payment, or as a separate Journal against the same bill (choose in 'Bills & discount')",
-    "Bank statement: ✎ Choose bills on every bill-wise line — untick a disputed bill and the next bill is taken in its place (that bill is left out for the whole statement for this party); take a credit note / advance off; change amounts; ↺ automatic goes back to oldest-first",
-    "Bank statement: a bill-wise party typed by hand now shows its pending bills and discount too (like a party the app found); the list keeps its scroll place",
-    "Bank statement: the party ledger is looked for in every column (narration, ref, remarks…), any bank",
-    "Bank statement: after 'Check with Tally' the lines still missing are ticked and shown first; already-in-Tally lines sit in their own group (hidden, click to show)",
-    "Bank statement: Filter box (e.g. 'charges') — only those lines shown; Apply sets one ledger for all shown lines; Tick only these",
-    "Bulk payments / receipts: 'Same ledger for all rows' — type only date, amount, ref, narration"
+    "Bank statement: discount can be recorded inside the receipt / payment, or as a separate Journal against the same bill (choose in 'Bills & discount')"
   ]
 }
