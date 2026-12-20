@@ -1,7 +1,10 @@
 {
-  "ver": "13.64",
+  "ver": "13.66",
   "zip": "https://sjhubli-glitch.github.io/hisaab-auto-updates/Hisaab-Auto.zip",
   "notes": [
+    "Excel / Paste and GSTR-2B each show only their own work: the GSTR-2B list stays on the GSTR-2B page (kept for when you come back); a GSTR-2B file read on the Excel page opens the GSTR-2B page",
+    "Excel / GSTR-2B page: '✖ Clear GSTR-2B' next to 'Change file', and the Clear button under the paste box now empties the whole page (pasted text, file / GSTR-2B, vouchers not yet sent)",
+    "GSTR-2B list: stock item and qty back on one line (box widths set for this list)",
     "The window no longer jumps while you work: the scrollbar place is kept, name boxes have one fixed width (full name on mouse-over), the bank / GSTR-2B lists keep one height, and every redraw keeps your scroll place",
     "FIX Bank statement: the statement's account number is read and the Tally bank ledger with that A/c No. is chosen; a statement of another account than the chosen ledger is stopped (4 accounts in one bank never mix)",
     "GSTR-2B: same easy tabs as the bank page — ✔ Matched · ≠ Mismatch (bill no. / amount) · ➕ Only in GSTR-2B (record) · ↩ Reverse charge (separate) · ⚠ Only in Tally (next month / not in 2B)",
@@ -10,8 +13,6 @@
     "Bank statement: cheque returns are found as soon as the statement is read (same amount in and out, return word or cheque-clearing lines within 2 days) and are not posted unless ticked",
     "Bank statement: at the top of 'Only in bank' — party lines adjusted against bills or posted On Account; discount in the same voucher or as a separate Journal",
     "Bank statement: better bill suggestion — bills that add up exactly to the amount, then bills a little more than the amount (short part offered as discount / credit note / still due), then oldest first",
-    "Bank statement: a short payment asks why — still due (party pays later) · discount · a credit note (picked from the party's pending notes); an excess payment goes On Account as advance",
-    "Every ledger / item / party box on every screen grows with the name, so the full ledger name can be read (and shows on mouse-over)",
-    "Bank reconciliation: only same date + same amount is matched by itself; a cheque cleared days later, a small amount difference or a returned cheque is only suggested, with the reason (confirm one by one or all)"
+    "Bank statement: a short payment asks why — still due (party pays later) · discount · a credit note (picked from the party's pending notes); an excess payment goes On Account as advance"
   ]
 }
