@@ -1,12 +1,13 @@
 {
-  "ver": "13.47",
+  "ver": "13.50",
   "zip": "https://sjhubli-glitch.github.io/hisaab-auto-updates/Hisaab-Auto.zip",
   "notes": [
+    "GSTR-2B: stock item is optional — a goods bill with a stock item becomes an Item Invoice, without one an Accounting Invoice (decided bill by bill)",
+    "New start page: tiles in the middle, no side menu. A page opens full screen; ✕ Close (or Esc) goes back to the tiles; ☰ switches to another page",
+    "Bank statement and GSTR-2B: once the file is read the page is clean and full width — the file box folds behind 'Change file', the notes fold into one line (opens by itself when something needs a look), the table gets the whole screen",
     "FIX: a minus Round Off (e.g. -0.53) showed as +0.53 when the voucher was opened in Tally, so the total looked 1.06 more - lines below the party now sit on the voucher side with a minus amount, like Tally",
     "Bulk payments / receipts: the Ref / UTR / Chq goes to Tally's 'Supplier Inv/Ref No.' (bill-wise New Ref / Agst Ref unchanged)",
     "Payments / receipts straight to an expense ledger (e.g. RCM freight paid in cash) carry State, Country, Unregistered and Place of Supply - no more GSTR-3B 'Uncertain Transactions'",
-    "Narration no longer repeats the Ref; FIX: '·', '₹' and Hindi letters reached Tally as 'Â·'",
-    "TripleDiscount.tdl v8: D1 / D2 / D3 % and Net Rate before Quantity - Tally's own columns and 'Rate (Incl. of Tax)' title stay in place",
-    "TripleDiscount.tdl v7: titles on the 2nd heading line (e.g. 'Rate (Incl. of Tax)') stay over their own column"
+    "Narration no longer repeats the Ref; FIX: '·', '₹' and Hindi letters reached Tally as 'Â·'"
   ]
 }
