@@ -1,7 +1,10 @@
 {
-  "ver": "13.62",
+  "ver": "13.63",
   "zip": "https://sjhubli-glitch.github.io/hisaab-auto-updates/Hisaab-Auto.zip",
   "notes": [
+    "FIX Bank statement: the statement's account number is read and the Tally bank ledger with that A/c No. is chosen; a statement of another account than the chosen ledger is stopped (4 accounts in one bank never mix)",
+    "GSTR-2B: same easy tabs as the bank page — ✔ Matched · ≠ Mismatch (bill no. / amount) · ➕ Only in GSTR-2B (record) · ↩ Reverse charge (separate) · ⚠ Only in Tally (next month / not in 2B)",
+    "GSTR-2B: record goods bills with stock item where filled, or all without stock item (Accounting Invoice)",
     "Bank statement: new flow with tabs — ✔ Matched in Tally (set bank date) · ? To confirm · ➕ Only in bank (post) · ↩ Cheque returns · ⚠ Only in Tally · 📅 Day by day",
     "Bank statement: cheque returns are found as soon as the statement is read (same amount in and out, return word or cheque-clearing lines within 2 days) and are not posted unless ticked",
     "Bank statement: at the top of 'Only in bank' — party lines adjusted against bills or posted On Account; discount in the same voucher or as a separate Journal",
@@ -10,9 +13,6 @@
     "Every ledger / item / party box on every screen grows with the name, so the full ledger name can be read (and shows on mouse-over)",
     "Bank reconciliation: only same date + same amount is matched by itself; a cheque cleared days later, a small amount difference or a returned cheque is only suggested, with the reason (confirm one by one or all)",
     "Bank reconciliation: Tally is read from 60 days before the statement, so an older cheque cleared now is found and not posted again",
-    "Bank reconciliation: new 'Day by day' table — bank and Tally in / out / balance / difference for every date, the first day with a difference marked; click a day to see both sides line by line",
-    "Bank statement: the Bank reconciliation box is always on view again (it had folded into the notes); '✔ Save bank date in Tally' also sits on the 'Already in Tally' group; after the new vouchers are made the statement is checked with Tally again, so they get their bank date with the same button",
-    "Bank statement: after ✎ Choose bills, money still due on a chosen bill can be taken as discount (inside the receipt or as a separate Journal), like in automatic",
-    "Bank statement: discount can be recorded inside the receipt / payment, or as a separate Journal against the same bill (choose in 'Bills & discount')"
+    "Bank reconciliation: new 'Day by day' table — bank and Tally in / out / balance / difference for every date, the first day with a difference marked; click a day to see both sides line by line"
   ]
 }
