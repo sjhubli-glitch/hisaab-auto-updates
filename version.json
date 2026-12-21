@@ -1,7 +1,10 @@
 {
-  "ver": "13.68",
+  "ver": "13.69",
   "zip": "https://sjhubli-glitch.github.io/hisaab-auto-updates/Hisaab-Auto.zip",
   "notes": [
+    "FIX Make ledgers bill-wise: the Opening Journal is read back from Tally — if Tally saved it 'On Account' on both sides (without the bill 'Opening Balance') it is removed again and the page stops with a clear message; a journal already saved that way is made again on the next run",
+    "Make ledgers bill-wise: after switching bill-wise on, the ledger setting is read back — if Tally did not switch it on, nothing more is sent (otherwise Tally drops every bill name)",
+    "Home tiles: '&' shows as '&' (not '&amp;')",
     "FIX: 'TDL add-ons' in the menu opens the TDL download page again",
     "New: Negative stock - items in minus on a date, the in-stock item they really came from (suggested by name and unit), one Stock Journal each (quantity only, zero value)",
     "Excel / Paste and GSTR-2B each show only their own work: the GSTR-2B list stays on the GSTR-2B page (kept for when you come back); a GSTR-2B file read on the Excel page opens the GSTR-2B page",
