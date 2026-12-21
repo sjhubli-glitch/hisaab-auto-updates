@@ -1,12 +1,12 @@
 {
-  "ver": "13.67",
+  "ver": "13.68",
   "zip": "https://sjhubli-glitch.github.io/hisaab-auto-updates/Hisaab-Auto.zip",
   "notes": [
+    "FIX: 'TDL add-ons' in the menu opens the TDL download page again",
     "New: Negative stock - items in minus on a date, the in-stock item they really came from (suggested by name and unit), one Stock Journal each (quantity only, zero value)",
     "Excel / Paste and GSTR-2B each show only their own work: the GSTR-2B list stays on the GSTR-2B page (kept for when you come back); a GSTR-2B file read on the Excel page opens the GSTR-2B page",
     "Excel / GSTR-2B page: '✖ Clear GSTR-2B' next to 'Change file', and the Clear button under the paste box now empties the whole page (pasted text, file / GSTR-2B, vouchers not yet sent)",
     "GSTR-2B list: stock item and qty back on one line (box widths set for this list)",
-    "The window no longer jumps while you work: the scrollbar place is kept, name boxes have one fixed width (full name on mouse-over), the bank / GSTR-2B lists keep one height, and every redraw keeps your scroll place",
-    "FIX Bank statement: the statement's account number is read and the Tally bank ledger with that A/c No. is chosen; a statement of another account than the chosen ledger is stopped (4 accounts in one bank never mix)"
+    "The window no longer jumps while you work: the scrollbar place is kept, name boxes have one fixed width (full name on mouse-over), the bank / GSTR-2B lists keep one height, and every redraw keeps your scroll place"
   ]
 }
