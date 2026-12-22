@@ -1,7 +1,8 @@
 {
-  "ver": "13.74",
+  "ver": "13.75",
   "zip": "https://sjhubli-glitch.github.io/hisaab-auto-updates/Hisaab-Auto.zip",
   "notes": [
+    "Bank statement: next to 'Ledger for all shown ticked lines' choose the Type too — Auto / Payment-Receipt / Contra / Journal — e.g. filter 'CHARGES', ledger Bank Charges, type Journal, Apply",
     "NEW Provisional and projected P/L, Balance Sheet (Month-end / year-end): this year's figures from Tally up to a date taken for the full year, plus the next 2 years with a growth % for each head — stock and debtors with sales, creditors with purchases, depreciation on fixed assets, profit to capital, cash & bank balancing; rounded to Rs.1/5/10/100/1000, Indian commas; Excel and PDF",
     "PDF: the minus sign prints correctly",
     "Faster Make ledgers bill-wise (and copy / sync): a month where only a few days are needed is read day by day instead of the whole month's Day Book",
@@ -11,7 +12,6 @@
     "FIX Make ledgers bill-wise: the check after saving now looks for the bill NAME — an 'On Account' line no longer counts as done; if Tally saved the first voucher 'On Account' the app stops there (other vouchers untouched) and offers '⬇ Details for support'",
     "FIX Make ledgers bill-wise: the Opening Journal is read back from Tally — if Tally saved it 'On Account' on both sides (without the bill 'Opening Balance') it is removed again and the page stops with a clear message; a journal already saved that way is made again on the next run",
     "Make ledgers bill-wise: after switching bill-wise on, the ledger setting is read back — if Tally did not switch it on, nothing more is sent (otherwise Tally drops every bill name)",
-    "Home tiles: '&' shows as '&' (not '&amp;')",
-    "FIX: 'TDL add-ons' in the menu opens the TDL download page again"
+    "Home tiles: '&' shows as '&' (not '&amp;')"
   ]
 }
