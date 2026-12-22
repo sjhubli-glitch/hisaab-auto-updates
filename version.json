@@ -1,7 +1,8 @@
 {
-  "ver": "13.77",
+  "ver": "13.78",
   "zip": "https://sjhubli-glitch.github.io/hisaab-auto-updates/Hisaab-Auto.zip",
   "notes": [
+    "FIX bank reconciliation: 'Matched' only when the amount is the same to the paisa (was: up to 50 paise). A small difference (e.g. interest 5,000.18 in bank vs 5,000.00 + 0.18 in Tally) now shows in 'To confirm' with 'amount differs by Rs.0.18'",
     "FIX pending bills: read from Tally with their own Dr / Cr — a debit note / advance paid to a supplier (or credit note / advance from a customer) now comes as minus and is taken off the bill, not added. 'Choose bills' shows Dr / Cr with every amount",
     "Bank statement: a masked account number (892XXXXXXXX853) or only the last digits in Tally (…853) no longer shows 'Wrong bank ledger' — when the last digits match, the app asks once: '✔ Yes, same account' (remembered); different last digits still stop",
     "Bank statement: next to 'Ledger for all shown ticked lines' choose the Type too — Auto / Payment-Receipt / Contra / Journal — e.g. filter 'CHARGES', ledger Bank Charges, type Journal, Apply",
@@ -11,7 +12,6 @@
     "Make ledgers bill-wise shows the time taken: reading from Tally · saving · checking",
     "FIX Make ledgers bill-wise: on the same day Tally itself decides (by its entry order) which voucher is 'New Ref' and which 'Agst Ref' — same bill name and amount is now accepted, no false 'Stopped'",
     "FIX Make ledgers bill-wise: the check after saving compares bill type, name and amount (Tally keeps the bill date but does not send it back) — no more false 'Stopped' when Tally saved the bill correctly",
-    "FIX Make ledgers bill-wise: the check after saving now looks for the bill NAME — an 'On Account' line no longer counts as done; if Tally saved the first voucher 'On Account' the app stops there (other vouchers untouched) and offers '⬇ Details for support'",
-    "FIX Make ledgers bill-wise: the Opening Journal is read back from Tally — if Tally saved it 'On Account' on both sides (without the bill 'Opening Balance') it is removed again and the page stops with a clear message; a journal already saved that way is made again on the next run"
+    "FIX Make ledgers bill-wise: the check after saving now looks for the bill NAME — an 'On Account' line no longer counts as done; if Tally saved the first voucher 'On Account' the app stops there (other vouchers untouched) and offers '⬇ Details for support'"
   ]
 }
