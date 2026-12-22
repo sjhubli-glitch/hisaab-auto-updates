@@ -1,7 +1,8 @@
 {
- "ver": "13.80",
+ "ver": "13.81",
  "zip": "https://sjhubli-glitch.github.io/hisaab-auto-updates/Hisaab-Auto.zip",
  "notes": [
+  "Bank → Choose bills: a Discount column per bill (money + discount closes the bill) and a button to put the balance of ticked bills as discount",
   "Bank: when a party has 2–3 lines in one statement, each line's Choose bills shows only what is still pending after the earlier lines",
   "Bank → Choose bills now opens as a popup: Cr bills and Dr notes/advances shown apart, plus New Ref and On Account rows",
   "FIX bank reconciliation: 'Matched' only when the amount is the same to the paisa (was: up to 50 paise). A small difference (e.g. interest 5,000.18 in bank vs 5,000.00 + 0.18 in Tally) now shows in 'To confirm' with 'amount differs by Rs.0.18'",
@@ -11,7 +12,6 @@
   "NEW Provisional and projected P/L, Balance Sheet (Month-end / year-end): this year's figures from Tally up to a date taken for the full year, plus the next 2 years with a growth % for each head — stock and debtors with sales, creditors with purchases, depreciation on fixed assets, profit to capital, cash & bank balancing; rounded to Rs.1/5/10/100/1000, Indian commas; Excel and PDF",
   "PDF: the minus sign prints correctly",
   "Faster Make ledgers bill-wise (and copy / sync): a month where only a few days are needed is read day by day instead of the whole month's Day Book",
-  "Make ledgers bill-wise shows the time taken: reading from Tally · saving · checking",
-  "FIX Make ledgers bill-wise: on the same day Tally itself decides (by its entry order) which voucher is 'New Ref' and which 'Agst Ref' — same bill name and amount is now accepted, no false 'Stopped'"
+  "Make ledgers bill-wise shows the time taken: reading from Tally · saving · checking"
  ]
 }
