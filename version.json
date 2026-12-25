@@ -1,7 +1,8 @@
 {
- "ver": "13.82",
+ "ver": "13.83",
  "zip": "https://sjhubli-glitch.github.io/hisaab-auto-updates/Hisaab-Auto.zip",
  "notes": [
+  "Bank PDF: IDBI statement read correctly — date and narration printed left of their headings, and the summary box on page 2 no longer cuts the list",
   "Provisional / projected P&L and Balance Sheet: new blue-box figures — sales, purchase and expense growth, GP %, debtor/creditor days, OD, interest, income tax, partners' share and drawings, depreciation per asset",
   "Bank → Choose bills: a Discount column per bill (money + discount closes the bill) and a button to put the balance of ticked bills as discount",
   "Bank: when a party has 2–3 lines in one statement, each line's Choose bills shows only what is still pending after the earlier lines",
@@ -11,7 +12,6 @@
   "Bank statement: a masked account number (892XXXXXXXX853) or only the last digits in Tally (…853) no longer shows 'Wrong bank ledger' — when the last digits match, the app asks once: '✔ Yes, same account' (remembered); different last digits still stop",
   "Bank statement: next to 'Ledger for all shown ticked lines' choose the Type too — Auto / Payment-Receipt / Contra / Journal — e.g. filter 'CHARGES', ledger Bank Charges, type Journal, Apply",
   "NEW Provisional and projected P/L, Balance Sheet (Month-end / year-end): this year's figures from Tally up to a date taken for the full year, plus the next 2 years with a growth % for each head — stock and debtors with sales, creditors with purchases, depreciation on fixed assets, profit to capital, cash & bank balancing; rounded to Rs.1/5/10/100/1000, Indian commas; Excel and PDF",
-  "PDF: the minus sign prints correctly",
-  "Faster Make ledgers bill-wise (and copy / sync): a month where only a few days are needed is read day by day instead of the whole month's Day Book"
+  "PDF: the minus sign prints correctly"
  ]
 }
