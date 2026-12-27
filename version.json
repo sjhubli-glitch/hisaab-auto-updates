@@ -1,7 +1,8 @@
 {
- "ver": "13.87",
+ "ver": "13.88",
  "zip": "https://sjhubli-glitch.github.io/hisaab-auto-updates/Hisaab-Auto.zip",
  "notes": [
+  "Bank: \"also fill Bank Date\" is on by default again — entries made from the statement are reconciled at once (with cheque / UTR no.)",
   "Bank: Bank Date is now optional (off = reconcile in Tally's own Bank Reconciliation); Matched tab: \"Add cheque / UTR no. only\" for entries already in Tally",
   "Bank: vouchers now carry the bank details (cheque / UTR no., date, bank date) so Tally's own Bank Reconciliation finds them; Set bank date also adds the cheque / UTR no.",
   "Bank → Only in bank split: Money in / Money out / Contra, and Ready to post / Discount / Check — post one group at a time; bills are read again after each batch",
@@ -11,7 +12,6 @@
   "Bank → Choose bills: a Discount column per bill (money + discount closes the bill) and a button to put the balance of ticked bills as discount",
   "Bank: when a party has 2–3 lines in one statement, each line's Choose bills shows only what is still pending after the earlier lines",
   "Bank → Choose bills now opens as a popup: Cr bills and Dr notes/advances shown apart, plus New Ref and On Account rows",
-  "FIX bank reconciliation: 'Matched' only when the amount is the same to the paisa (was: up to 50 paise). A small difference (e.g. interest 5,000.18 in bank vs 5,000.00 + 0.18 in Tally) now shows in 'To confirm' with 'amount differs by Rs.0.18'",
-  "FIX pending bills: read from Tally with their own Dr / Cr — a debit note / advance paid to a supplier (or credit note / advance from a customer) now comes as minus and is taken off the bill, not added. 'Choose bills' shows Dr / Cr with every amount"
+  "FIX bank reconciliation: 'Matched' only when the amount is the same to the paisa (was: up to 50 paise). A small difference (e.g. interest 5,000.18 in bank vs 5,000.00 + 0.18 in Tally) now shows in 'To confirm' with 'amount differs by Rs.0.18'"
  ]
 }
