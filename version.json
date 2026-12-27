@@ -1,7 +1,8 @@
 {
- "ver": "13.85",
+ "ver": "13.86",
  "zip": "https://sjhubli-glitch.github.io/hisaab-auto-updates/Hisaab-Auto.zip",
  "notes": [
+  "Bank: vouchers now carry the bank details (cheque / UTR no., date, bank date) so Tally's own Bank Reconciliation finds them; Set bank date also adds the cheque / UTR no.",
   "Bank → Only in bank split: Money in / Money out / Contra, and Ready to post / Discount / Check — post one group at a time; bills are read again after each batch",
   "Bulk expenses: new repeat \"Once a month — last day\" (31 Jan, 28/29 Feb, 31 Mar …)",
   "Bank PDF: IDBI statement read correctly — date and narration printed left of their headings, and the summary box on page 2 no longer cuts the list",
@@ -11,7 +12,6 @@
   "Bank → Choose bills now opens as a popup: Cr bills and Dr notes/advances shown apart, plus New Ref and On Account rows",
   "FIX bank reconciliation: 'Matched' only when the amount is the same to the paisa (was: up to 50 paise). A small difference (e.g. interest 5,000.18 in bank vs 5,000.00 + 0.18 in Tally) now shows in 'To confirm' with 'amount differs by Rs.0.18'",
   "FIX pending bills: read from Tally with their own Dr / Cr — a debit note / advance paid to a supplier (or credit note / advance from a customer) now comes as minus and is taken off the bill, not added. 'Choose bills' shows Dr / Cr with every amount",
-  "Bank statement: a masked account number (892XXXXXXXX853) or only the last digits in Tally (…853) no longer shows 'Wrong bank ledger' — when the last digits match, the app asks once: '✔ Yes, same account' (remembered); different last digits still stop",
-  "Bank statement: next to 'Ledger for all shown ticked lines' choose the Type too — Auto / Payment-Receipt / Contra / Journal — e.g. filter 'CHARGES', ledger Bank Charges, type Journal, Apply"
+  "Bank statement: a masked account number (892XXXXXXXX853) or only the last digits in Tally (…853) no longer shows 'Wrong bank ledger' — when the last digits match, the app asks once: '✔ Yes, same account' (remembered); different last digits still stop"
  ]
 }
