@@ -1,7 +1,8 @@
 {
- "ver": "13.88",
+ "ver": "13.89",
  "zip": "https://sjhubli-glitch.github.io/hisaab-auto-updates/Hisaab-Auto.zip",
  "notes": [
+  "Bank → To confirm: far fewer wrong suggestions — UPI/NEFT only within 3 days, cheques 20 days, longer only with the same cheque/UTR no. or the party name; a cheque is never matched to a UPI receipt",
   "Bank: \"also fill Bank Date\" is on by default again — entries made from the statement are reconciled at once (with cheque / UTR no.)",
   "Bank: Bank Date is now optional (off = reconcile in Tally's own Bank Reconciliation); Matched tab: \"Add cheque / UTR no. only\" for entries already in Tally",
   "Bank: vouchers now carry the bank details (cheque / UTR no., date, bank date) so Tally's own Bank Reconciliation finds them; Set bank date also adds the cheque / UTR no.",
@@ -11,7 +12,6 @@
   "Provisional / projected P&L and Balance Sheet: new blue-box figures — sales, purchase and expense growth, GP %, debtor/creditor days, OD, interest, income tax, partners' share and drawings, depreciation per asset",
   "Bank → Choose bills: a Discount column per bill (money + discount closes the bill) and a button to put the balance of ticked bills as discount",
   "Bank: when a party has 2–3 lines in one statement, each line's Choose bills shows only what is still pending after the earlier lines",
-  "Bank → Choose bills now opens as a popup: Cr bills and Dr notes/advances shown apart, plus New Ref and On Account rows",
-  "FIX bank reconciliation: 'Matched' only when the amount is the same to the paisa (was: up to 50 paise). A small difference (e.g. interest 5,000.18 in bank vs 5,000.00 + 0.18 in Tally) now shows in 'To confirm' with 'amount differs by Rs.0.18'"
+  "Bank → Choose bills now opens as a popup: Cr bills and Dr notes/advances shown apart, plus New Ref and On Account rows"
  ]
 }
