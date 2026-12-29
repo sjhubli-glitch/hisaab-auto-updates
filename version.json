@@ -1,7 +1,8 @@
 {
- "ver": "13.93",
+ "ver": "13.94",
  "zip": "https://sjhubli-glitch.github.io/hisaab-auto-updates/Hisaab-Auto.zip",
  "notes": [
+  "Bank → 👁 view: empty bill / bank lines that Tally sends are no longer shown (\"0.00 Cr\", \"no bank date\")",
   "Bank → Matched in Tally: 👁 view shows the Tally voucher of a line — ledgers, Dr / Cr, bills, cheque / UTR no. and bank date",
   "Bank → Choose bills: a ticked bill not fully paid now shows \"Still due ₹… on bill\" instead of \"exactly settled\"",
   "Bank → Choose bills: New Ref can now be on the bills' side — money held back for a debit / credit note to book later (bills − DN = paid)",
@@ -11,7 +12,6 @@
   "Bank: Bank Date is now optional (off = reconcile in Tally's own Bank Reconciliation); Matched tab: \"Add cheque / UTR no. only\" for entries already in Tally",
   "Bank: vouchers now carry the bank details (cheque / UTR no., date, bank date) so Tally's own Bank Reconciliation finds them; Set bank date also adds the cheque / UTR no.",
   "Bank → Only in bank split: Money in / Money out / Contra, and Ready to post / Discount / Check — post one group at a time; bills are read again after each batch",
-  "Bulk expenses: new repeat \"Once a month — last day\" (31 Jan, 28/29 Feb, 31 Mar …)",
-  "Bank PDF: IDBI statement read correctly — date and narration printed left of their headings, and the summary box on page 2 no longer cuts the list"
+  "Bulk expenses: new repeat \"Once a month — last day\" (31 Jan, 28/29 Feb, 31 Mar …)"
  ]
 }
