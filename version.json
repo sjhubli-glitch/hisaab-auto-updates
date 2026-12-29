@@ -1,7 +1,8 @@
 {
- "ver": "13.91",
+ "ver": "13.92",
  "zip": "https://sjhubli-glitch.github.io/hisaab-auto-updates/Hisaab-Auto.zip",
  "notes": [
+  "Bank → Choose bills: a ticked bill not fully paid now shows \"Still due ₹… on bill\" instead of \"exactly settled\"",
   "Bank → Choose bills: New Ref can now be on the bills' side — money held back for a debit / credit note to book later (bills − DN = paid)",
   "New: 📘 Audited closing → opening — after the split, audited balance-sheet ledgers (with pending bills), closing stock and P&L A/c become the openings of the new year company; same name sent, look-alike asked, missing created; Undo",
   "Bank → To confirm: far fewer wrong suggestions — UPI/NEFT only within 3 days, cheques 20 days, longer only with the same cheque/UTR no. or the party name; a cheque is never matched to a UPI receipt",
@@ -11,7 +12,6 @@
   "Bank → Only in bank split: Money in / Money out / Contra, and Ready to post / Discount / Check — post one group at a time; bills are read again after each batch",
   "Bulk expenses: new repeat \"Once a month — last day\" (31 Jan, 28/29 Feb, 31 Mar …)",
   "Bank PDF: IDBI statement read correctly — date and narration printed left of their headings, and the summary box on page 2 no longer cuts the list",
-  "Provisional / projected P&L and Balance Sheet: new blue-box figures — sales, purchase and expense growth, GP %, debtor/creditor days, OD, interest, income tax, partners' share and drawings, depreciation per asset",
-  "Bank → Choose bills: a Discount column per bill (money + discount closes the bill) and a button to put the balance of ticked bills as discount"
+  "Provisional / projected P&L and Balance Sheet: new blue-box figures — sales, purchase and expense growth, GP %, debtor/creditor days, OD, interest, income tax, partners' share and drawings, depreciation per asset"
  ]
 }
