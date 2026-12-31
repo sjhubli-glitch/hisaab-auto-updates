@@ -1,7 +1,8 @@
 {
- "ver": "13.95",
+ "ver": "13.96",
  "zip": "https://sjhubli-glitch.github.io/hisaab-auto-updates/Hisaab-Auto.zip",
  "notes": [
+  "13.96: 🛡 Tally backup before changes — before the first change of the day in a company, Hisaab Auto asks for a backup and can make a zip copy of the company's Tally data (Documents → Hisaab Auto Backups). Tally Bridge v8.",
   "Every voucher sent is now remembered (ledgers + bills); Bank → 👁 view says if Tally still has what Hisaab Auto sent, or shows what was sent",
   "Bank → 👁 view: empty bill / bank lines that Tally sends are no longer shown (\"0.00 Cr\", \"no bank date\")",
   "Bank → Matched in Tally: 👁 view shows the Tally voucher of a line — ledgers, Dr / Cr, bills, cheque / UTR no. and bank date",
@@ -11,7 +12,6 @@
   "Bank → To confirm: far fewer wrong suggestions — UPI/NEFT only within 3 days, cheques 20 days, longer only with the same cheque/UTR no. or the party name; a cheque is never matched to a UPI receipt",
   "Bank: \"also fill Bank Date\" is on by default again — entries made from the statement are reconciled at once (with cheque / UTR no.)",
   "Bank: Bank Date is now optional (off = reconcile in Tally's own Bank Reconciliation); Matched tab: \"Add cheque / UTR no. only\" for entries already in Tally",
-  "Bank: vouchers now carry the bank details (cheque / UTR no., date, bank date) so Tally's own Bank Reconciliation finds them; Set bank date also adds the cheque / UTR no.",
-  "Bank → Only in bank split: Money in / Money out / Contra, and Ready to post / Discount / Check — post one group at a time; bills are read again after each batch"
+  "Bank: vouchers now carry the bank details (cheque / UTR no., date, bank date) so Tally's own Bank Reconciliation finds them; Set bank date also adds the cheque / UTR no."
  ]
 }
